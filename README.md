@@ -34,8 +34,9 @@ profile = {
 
 ---
 
-## 포트폴리오 정리 홈페이지 
+## 🌐 개인 포트폴리오 대문 홈페이지
 
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-4f52c8?style=flat-square&logo=github)](https://ashes331.github.io)
 
 
 
