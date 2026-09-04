@@ -126,14 +126,25 @@ OpenCV      █████░░░░░░░░░░░░░░░   50%
 
 ## 🚀 Repository Archive
 
+### 📅 개인활동
+
+| 저장소 | 설명 | 스택 |
+|---|---|---|
+
+
+### 📅 졸업작품 
+
+| 저장소 | 설명 | 스택 |
+|---|---|---|
+| 📱 **[mobileproject](https://github.com/ashes331/mobileproject)** | 모바일 프로젝트 | `JavaScript` |
+
 ### 📅 2026
 
 | 저장소 | 설명 | 스택 |
 |---|---|---|
 | 🎓 **[2026-Capstone](https://github.com/ashes331/2026-Capstone)** | 2026 캡스톤디자인 | `Python` `MCP` |
 | 🤖 **[2026-AI-ServiceProject](https://github.com/ashes331/2026-AI-ServiceProject)** | 인공지능서비스프로젝트 관련 코드 모음 | `HTML` `JavaScript` |
-| 📱 **[mobileproject](https://github.com/ashes331/mobileproject)** | 모바일 프로젝트 | `JavaScript` |
-| 🛝 **[Special-Playground](https://github.com/ashes331/Special-Playground)** | 개인 실험 및 테스트 저장소 | `Python` |
+| 🛝 **[2026-RecentAI](https://github.com/ashes331/2026-RecentAI)** | 최신 인공지능 | `Python` `ollama` |
 
 ### 📅 2025
 
