@@ -136,7 +136,7 @@ OpenCV      █████░░░░░░░░░░░░░░░   50%
 
 | 저장소 | 설명 | 스택 |
 |---|---|---|
-| 📱 **[mobileproject](https://github.com/ashes331/mobileproject)** | 모바일 프로젝트 | `JavaScript` |
+| 📱 **[Capstone-F5](https://github.com/Capstone-F5/CapstoneProject)** | 졸업작품 팀 저장소 | `Python` |
 
 ### 📅 2026
 
